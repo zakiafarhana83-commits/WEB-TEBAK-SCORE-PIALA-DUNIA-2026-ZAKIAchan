@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal 16 Besar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 MUNDIAL 2026</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="bracket.html">Bagan Pertandingan</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="papan-poin.html">Papan Poin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>📅 Jadwal Babak 16 Besar</h1>
+        <div class="card" id="daftarJadwal"></div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const wadah = document.getElementById('daftarJadwal');
+            jadwal16Besar.forEach(p => {
+                const el = document.createElement('div');
+                el.className = 'jadwal-item';
+                el.innerHTML = `
+                    <h4>${p.tim1} vs ${p.tim2}</h4>
+                    <p>📆 ${p.tanggal} | ⏰ ${p.jam}</p>
+                `;
+                wadah.appendChild(el);
+            });
+        });
+    </script>
+</body>
+</html>

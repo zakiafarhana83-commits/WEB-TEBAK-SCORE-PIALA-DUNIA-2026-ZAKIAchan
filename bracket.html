@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagan Fase Gugur</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 MUNDIAL 2026</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="bracket.html">Bagan Pertandingan</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="papan-poin.html">Papan Poin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>📊 Bagan Fase Gugur</h1>
+        <div class="card bracket-grid">
+            <div class="babak">
+                <h4>16 Besar</h4>
+                <select class="input-bagan" data-babak="16" data-id="1">
+                    <option value="">Pemenang Grup A vs 3 Terbaik</option>
+                    <option>Pemenang Grup A</option>
+                    <option>3 Terbaik Grup</option>
+                </select>
+                <select class="input-bagan" data-babak="16" data-id="2">
+                    <option value="">Pemenang Grup B vs Peringkat 2 C</option>
+                    <option>Pemenang Grup B</option>
+                    <option>Peringkat 2 Grup C</option>
+                </select>
+                <select class="input-bagan" data-babak="16" data-id="3">
+                    <option value="">Pemenang Grup C vs Peringkat 2 A</option>
+                    <option>Pemenang Grup C</option>
+                    <option>Peringkat 2 Grup A</option>
+                </select>
+                <select class="input-bagan" data-babak="16" data-id="4">
+                    <option value="">Pemenang Grup D vs Peringkat 2 B</option>
+                    <option>Pemenang Grup D</option>
+                    <option>Peringkat 2 Grup B</option>
+                </select>
+            </div>
+
+            <div class="babak">
+                <h4>8 Besar</h4>
+                <select class="input-bagan" data-babak="8" data-id="1">
+                    <option value="">Pemenang 1 vs Pemenang 2</option>
+                </select>
+                <select class="input-bagan" data-babak="8" data-id="2">
+                    <option value="">Pemenang 3 vs Pemenang 4</option>
+                </select>
+            </div>
+
+            <div class="babak">
+                <h4>Semifinal</h4>
+                <select class="input-bagan" data-babak="semifinal" data-id="1">
+                    <option value="">Pemenang 8B-1 vs 8B-2</option>
+                </select>
+            </div>
+
+            <div class="babak">
+                <h4>Final</h4>
+                <select class="input-bagan" data-babak="final" data-id="1">
+                    <option value="">Pemenang Semifinal</option>
+                </select>
+                <p class="mt-2">🏆 Juara Dunia: <span id="hasilJuaraBagan">-</span></p>
+            </div>
+        </div>
+
+        <button class="btn mt-3" onclick="simpanBagan()">Simpan Bagan Prediksi</button>
+        <div id="pesanBagan" class="pesan mt-2"></div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

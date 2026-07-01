@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tebak Juara Dunia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 MUNDIAL 2026</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="bracket.html">Bagan Pertandingan</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="papan-poin.html">Papan Poin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>🏆 Tebak Juara Dunia 2026</h1>
+        <div class="card">
+            <form id="juaraForm">
+                <div class="form-group">
+                    <label>Nama Anda:</label>
+                    <input type="text" id="namaJuara" required>
+                </div>
+                <div class="form-group">
+                    <label>Pilih Negara:</label>
+                    <select id="negaraJuara" required></select>
+                </div>
+                <button type="submit" class="btn">Simpan Tebakan Juara</button>
+            </form>
+            <div id="hasilJuara" class="pesan mt-2"></div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const selectNegara = document.getElementById('negaraJuara');
+            daftarNegara.forEach(n => {
+                const opsi = document.createElement('option');
+                opsi.value = n;
+                opsi.textContent = n;
+                selectNegara.appendChild(opsi);
+            });
+
+            document.getElementById("juaraForm").addEventListener("submit", e => {
+                e.preventDefault();
+                const nama = document.getElementById("namaJuara").value.trim();
+                const negara = document.getElementById("negaraJuara").value;
+                simpanJuara(nama, negara);
+                document.getElementById("hasilJuara").innerHTML = `✅ Tebakan disimpan: <strong>${negara}</strong>`;
+                document.getElementById("hasilJuara").className = "pesan sukses";
+            });
+        });
+    </script>
+</body>
+</html>

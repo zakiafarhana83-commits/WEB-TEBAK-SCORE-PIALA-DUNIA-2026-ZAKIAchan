@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+
+/* Navigasi */
+.navbar {
+    background: #1a237e;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hamburger {
+    font-size: 1.5rem;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: block;
+}
+
+.nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #283593;
+    display: none;
+    flex-direction: column;
+    list-style: none;
+}
+
+.nav-links li a {
+    display: block;
+    padding: 0.8rem 1.5rem;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-links li a:hover {
+    background: #3949ab;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+/* Konten */
+main {
+    padding: 2rem 0;
+}
+
+h1, h2 {
+    color: #1a237e;
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.vs {
+    font-weight: bold;
+    color: #1a237e;
+}
+
+.btn {
+    width: 100%;
+    padding: 0.9rem;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1b5e20;
+}
+
+.pesan {
+    padding: 0.8rem;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.sukses {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+.info {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.jadwal-item {
+    padding: 1rem;
+    margin: 0.8rem 0;
+    background: #fafafa;
+    border-left: 4px solid #1a237e;
+    border-radius: 6px;
+}
+
+.bracket-grid {
+    display: grid;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.babak {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.babak select {
+    margin: 0.5rem 0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.table th, .table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #eee;
+}
+
+.table th {
+    background: #1a237e;
+    color: white;
+}
+
+/* Responsif Laptop */
+@media (min-width: 768px) {
+    .hamburger {
+        display: none;
+    }
+    .nav-links {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        background: transparent;
+        gap: 1rem;
+    }
+    .nav-links li a {
+        border: none;
+        padding: 0 0.5rem;
+    }
+    .bracket-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

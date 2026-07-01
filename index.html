@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tebak Skor Piala Dunia 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 MUNDIAL 2026</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="bracket.html">Bagan Pertandingan</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="papan-poin.html">Papan Poin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Konten -->
+    <main class="container">
+        <h1>Tebak Skor & Juara Dunia</h1>
+        <p class="text-center">Prediksikan skor dan juara untuk mengumpulkan poin!</p>
+
+        <div class="card">
+            <h2>Mulai Tebakan</h2>
+            <form id="tebakForm">
+                <div class="form-group">
+                    <label>Nama Anda:</label>
+                    <input type="text" id="namaPengguna" required placeholder="Masukkan nama lengkap">
+                </div>
+
+                <div class="form-group">
+                    <label>Pilih Pertandingan:</label>
+                    <select id="pilihPertandingan" required>
+                        <!-- Akan diisi otomatis dari JS -->
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Skor Tim 1:</label>
+                        <input type="number" min="0" value="0" id="skor1">
+                    </div>
+                    <span class="vs">VS</span>
+                    <div class="form-group">
+                        <label>Skor Tim 2:</label>
+                        <input type="number" min="0" value="0" id="skor2">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Simpan Tebakan</button>
+            </form>
+
+            <div id="pesan" class="pesan mt-2"></div>
+        </div>
+    </main>
+
+    <!-- Urutan WAJIB: data.js duluan, baru yang lain -->
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
